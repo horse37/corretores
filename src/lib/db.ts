@@ -5,7 +5,7 @@ if (!process.env.DATABASE_URL) {
 }
 
 // Configuração do pool com tratamento específico para SSL
-const isExternalDB = process.env.DATABASE_URL?.includes('50.114.32.196')
+const isExternalDB = process.env.DATABASE_URL?.includes('181.224.25.134')
 const pool = new Pool({
   connectionString: process.env.DATABASE_URL,
   ssl: isExternalDB ? false : (process.env.NODE_ENV === 'production' ? { rejectUnauthorized: false } : false),

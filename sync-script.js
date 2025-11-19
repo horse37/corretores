@@ -392,11 +392,11 @@ async function getAllLocalImoveis() {
     const { Pool } = require('pg');
     
     // Configuração do banco usando DATABASE_URL do .env
-    const connectionString = process.env.DATABASE_URL || 'postgresql://postgres:masterkey@50.114.32.196:5432/imobiliaria_db?schema=public';
+    const connectionString = process.env.DATABASE_URL || 'postgresql://postgres:masterkey@181.224.25.134:5432/imobiliaria_db?schema=public';
     console.log('🔗 Usando DATABASE_URL:', connectionString.replace(/:.*@/, ':***@'));
     
     const pool = new Pool({
-      connectionString: process.env.DATABASE_URL || 'postgresql://postgres:masterkey@50.114.32.196:5432/imobiliaria_db?schema=public'
+      connectionString: process.env.DATABASE_URL || 'postgresql://postgres:masterkey@181.224.25.134:5432/imobiliaria_db?schema=public'
     });
 
     // Buscar imóveis da base local

@@ -11,7 +11,7 @@ services:
     environment:
       - NODE_ENV=production
       # Usando a string de conexão para o banco de dados externo
-      - DATABASE_URL=postgresql://postgres:masterkey@50.114.32.196:5432/imobiliaria_db?schema=public
+      - DATABASE_URL=postgresql://postgres:masterkey@181.224.25.134:5432/imobiliaria_db?schema=public
       # Definindo um valor padrão para JWT_SECRET
       - JWT_SECRET=chave_jwt_secreta_para_desenvolvimento_local_12345
       - UPLOAD_DIR=./public/uploads
